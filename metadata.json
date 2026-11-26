@@ -1,0 +1,6 @@
+{
+  "name": "Nexus AI",
+  "description": "Cinematic AI agents experience — autonomous neural clusters architected to scale across your cloud stack.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
